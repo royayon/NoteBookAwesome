@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/royayon/NoteBookAwesome/main/images/NotebookAwesome_Banner.jpg" alt="NotebookAwesome — Numbered Cells, Navigator, and Custom Run Order" width="760" />
+</p>
+
 # NotebookAwesome
 
 **Cell numbering, naming, navigation, and custom run order — for Jupyter notebooks.**
@@ -13,7 +17,8 @@ Available for **VS Code**, **Cursor**, **Windsurf**, **Google Colab**, and **Bro
 
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-install-2b7cd3?logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=royayon.notebookawesome)
 [![Open VSX](https://img.shields.io/open-vsx/v/royayon/notebookawesome?label=Open%20VSX&color=a60ee5)](https://open-vsx.org/extension/royayon/notebookawesome)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Browser%20Extension-4285F4?logo=googlechrome)](browser-extension/)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/notebookawesome-colab-jup/egmbekfnappjpfbglnjkkgbnpoldfcop)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-install-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/notebookawesome-colab-jupyter/)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 ---
@@ -91,8 +96,9 @@ Names, colors, and run sequences are stored in the notebook's own metadata (`not
 - Open VSX: [open-vsx.org/extension/royayon/notebookawesome](https://open-vsx.org/extension/royayon/notebookawesome)
 
 ### 🌐 Google Colab & Browser Jupyter (Chrome, Edge, Firefox, Brave)
-- Load unpacked from the [`browser-extension/`](browser-extension/) folder or install from the Chrome Web Store / Edge Add-ons Store.
-- See [`browser-extension/README.md`](browser-extension/README.md) for full developer & publishing details.
+- **Chrome / Edge / Brave / Opera / Arc:** Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/notebookawesome-colab-jup/egmbekfnappjpfbglnjkkgbnpoldfcop).
+- **Firefox / LibreWolf / Floorp:** Install from [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/notebookawesome-colab-jupyter/).
+- **Manual / Developer Setup:** Load unpacked from [`browser-extension/`](browser-extension/) or grab the ZIP from [GitHub Releases](https://github.com/royayon/NoteBookAwesome/releases). See [`browser-extension/README.md`](browser-extension/README.md) for build & publishing details.
 
 ---
 

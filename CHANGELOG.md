@@ -53,4 +53,4 @@ This file is generated from [Conventional Commits](https://www.conventionalcommi
 
 ### Reverts
 
-* remove jump-to-output from nav panel ([6dbd968](https://github.com/royayon/NoteBookAwesome/commit/6dbd96816158015e24ca27f8b37cda408021ea0a)), closes [vscode#204961](https://github.com/royayon/vscode/issues/204961)
+* remove jump-to-output from nav panel ([6dbd968](https://github.com/royayon/NoteBookAwesome/commit/6dbd96816158015e24ca27f8b37cda408021ea0a)), closes [vscode#204961](https://github.com/microsoft/vscode/issues/204961)

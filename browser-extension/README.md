@@ -4,6 +4,9 @@
 
 Manifest V3 compliant cross-browser extension built for **Google Chrome**, **Microsoft Edge**, **Brave**, **Opera**, and **Firefox**.
 
+- **Install for Chrome / Edge / Brave:** [Chrome Web Store](https://chromewebstore.google.com/detail/notebookawesome-colab-jup/egmbekfnappjpfbglnjkkgbnpoldfcop)
+- **Install for Firefox:** [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/notebookawesome-colab-jupyter/)
+
 ---
 
 ## 📁 Directory Structure
@@ -11,10 +14,12 @@ Manifest V3 compliant cross-browser extension built for **Google Chrome**, **Mic
 ```
 browser-extension/
 ├── manifest.json       # Manifest V3 extension configuration
+├── amo-metadata.json   # Firefox Add-ons (AMO) submission metadata
 ├── popup.html          # Extension Toolbar Popup Dropdown page
 ├── package.json        # Build & bundling configuration
 ├── tsconfig.json       # TypeScript compiler settings
 ├── build.js            # Esbuild bundler script
+├── pack.js             # Cross-platform ZIP packager
 ├── generate_icons.js   # Generates 16px, 48px, 128px icons from root icon.svg
 ├── icons/              # Extension icons (16px, 48px, 128px)
 ├── dist/               # Bundled JS & CSS (popup.js, contentScript.js, background.js, styles.css)
@@ -30,8 +35,9 @@ browser-extension/
     ├── core/           # Metadata storage & run sequence parsing
     │   ├── metadataStore.ts
     │   └── runSequence.ts
-    └── ui/             # Header banners & Styles
+    └── ui/             # Header banners, navigator UI & Styles
         ├── header.ts
+        ├── navigator.ts
         └── styles.css
 ```
 

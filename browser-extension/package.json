@@ -1,7 +1,7 @@
 {
   "name": "notebookawesome-browser-extension",
   "version": "0.1.0",
-  "description": "Numbered headers, nameable cells, cell navigator, and custom run sequences for Google Colab and Jupyter Notebooks in Chrome and Edge.",
+  "description": "Numbered headers, nameable cells, cell navigator, and custom run sequences for Google Colab and Jupyter Notebooks in Chrome, Firefox, Edge, and Brave.",
   "scripts": {
     "build": "node build.js",
     "watch": "node build.js --watch",
